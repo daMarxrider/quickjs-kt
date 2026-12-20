@@ -1,0 +1,88 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../quickjs-kt/1.1.4-fork.1/quickjs-kt-1.1.4-fork.1.module",
+    "group": "io.github.dokar3",
+    "module": "quickjs-kt",
+    "version": "1.1.4-fork.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "mingwX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "mingw_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "quickjs-mingwX64Main.klib",
+          "url": "quickjs-kt-mingwx64-1.1.4-fork.1.klib",
+          "size": 280500,
+          "sha512": "a98395399b3f1929755a12d130865685a8eb3a69931f8135483d88cad5acaac7318f780b0bea98bdf641bfcbe1d502eae8f593401fa9d1a42596fde78c0273ca",
+          "sha256": "1f7dd07c64889955c3d60d22f5b4238608fbcca83b6a17c7b35ea490fb1d0a06",
+          "sha1": "49e08a3d71396ff1e16dc0a4c9abd76f13a36a7a",
+          "md5": "ad13cc1634eff5bef6d8f8b3f017e73e"
+        },
+        {
+          "name": "quickjs-mingwX64Cinterop-quickjsMain.klib",
+          "url": "quickjs-kt-mingwx64-1.1.4-fork.1-cinterop-quickjs.klib",
+          "size": 468412,
+          "sha512": "8942c960c77fbee0b45286fb032a79e8a69ea262c8b00f0b4dcd6efdf0936ddce2cef262b9074c38388585d9d9127bc1776bc2d0896dbf7b838bebf43afcc9b7",
+          "sha256": "bfeec8e2722cede72d65785e0a74264e4b1690c3e0afd34e95e1c8de30196987",
+          "sha1": "fdcb8bece67a616fa124d1d9666fec8666bc69cc",
+          "md5": "5f1251f1b0956a90f52ec00120e28b0a"
+        }
+      ]
+    },
+    {
+      "name": "mingwX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "mingw_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "quickjs-mingwx64-sources.jar",
+          "url": "quickjs-kt-mingwx64-1.1.4-fork.1-sources.jar",
+          "size": 62852,
+          "sha512": "fc410077a02662254cc22ee737d22e55d60ad4e88c27b73d8e3e085808ab23ec826d67c43d84a5b49bee5e83a1921303814d5d440df106df40e225bed6151bb7",
+          "sha256": "97e0a9e531873b2f4275c4dd34bb20ba5de9f0009c89356b1967eb0eb8ae6f5a",
+          "sha1": "ba9b9ac921bb54eeea92e2e154b22f1f248b318c",
+          "md5": "9c0e7c09f8af91c11c3e85bfc4744129"
+        }
+      ]
+    }
+  ]
+}

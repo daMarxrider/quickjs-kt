@@ -1,0 +1,125 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../quickjs-kt/1.1.4-fork.1/quickjs-kt-1.1.4-fork.1.module",
+    "group": "io.github.dokar3",
+    "module": "quickjs-kt",
+    "version": "1.1.4-fork.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "quickjs-iosArm64Main.klib",
+          "url": "quickjs-kt-iosarm64-1.1.4-fork.1.klib",
+          "size": 280499,
+          "sha512": "0ec09d9998620fdbcf81d3a13d14d10dda4a129b4d2eb73df540961b933ab5f639ab2751da6c94e3051c1e47bd1b55a4b412b547ccd3acad30285415c9214c2a",
+          "sha256": "307ac2c27f77fc136acb10460671540f9218db022fbb6d225549cb6b278bbefc",
+          "sha1": "a2ffe1a06d683beec490ff9cc625978fc9959324",
+          "md5": "49da515f4333655203e1d090f3d7799c"
+        },
+        {
+          "name": "quickjs-iosArm64Cinterop-quickjsMain.klib",
+          "url": "quickjs-kt-iosarm64-1.1.4-fork.1-cinterop-quickjs.klib",
+          "size": 463491,
+          "sha512": "f72cf2ab36f91ce66741b8098f55b4cd4dace359d5b6e8de0ed671b484f936b144e778442a33d6ce47109113b7520ac429710ab04c8a5c23724c9496dfa4eb62",
+          "sha256": "cb840557f4aa252ccd2b49275589f05e96ad8120ba0e73486a612c52959c982a",
+          "sha1": "217f6bcff7f6008a2610b27ccf1d46260b66c216",
+          "md5": "8d752373dce1d0f3f5f984776a8591fa"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "quickjs-iosarm64-sources.jar",
+          "url": "quickjs-kt-iosarm64-1.1.4-fork.1-sources.jar",
+          "size": 62852,
+          "sha512": "fc410077a02662254cc22ee737d22e55d60ad4e88c27b73d8e3e085808ab23ec826d67c43d84a5b49bee5e83a1921303814d5d440df106df40e225bed6151bb7",
+          "sha256": "97e0a9e531873b2f4275c4dd34bb20ba5de9f0009c89356b1967eb0eb8ae6f5a",
+          "sha1": "ba9b9ac921bb54eeea92e2e154b22f1f248b318c",
+          "md5": "9c0e7c09f8af91c11c3e85bfc4744129"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "quickjs-iosarm64-metadata.jar",
+          "url": "quickjs-kt-iosarm64-1.1.4-fork.1-metadata.jar",
+          "size": 93936,
+          "sha512": "f62c57dfab287f19d50046710b300653b4c38206bd998cdba3b567e723602af944568d103612e5ded39501f3ee8ac98d64c2e4afd8506c4d40e693027eab79e2",
+          "sha256": "22c6f61d071a134f9177857f5b807c5f6f730858efd338584ccb0bd780597c64",
+          "sha1": "0eff2d227b78bd0544da84406aeb71e5962cd20f",
+          "md5": "e3edfcdb1b659d0b5288737e12e1d1a8"
+        }
+      ]
+    }
+  ]
+}

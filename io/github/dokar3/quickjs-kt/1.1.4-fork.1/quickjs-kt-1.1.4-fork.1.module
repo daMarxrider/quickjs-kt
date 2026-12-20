@@ -1,0 +1,626 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.dokar3",
+    "module": "quickjs-kt",
+    "version": "1.1.4-fork.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "quickjs-metadata.jar",
+          "url": "quickjs-kt-1.1.4-fork.1.jar",
+          "size": 2273504,
+          "sha512": "8ca3ba3d74fa652e494ce42adc13bf894e7668dc5bc04e2a0dfb8d5ec60761ca5b14846ce2efccd5b0c86dc09f4ed93455aabbd4dc89616b55a887c15811d655",
+          "sha256": "b4fe96fd6c2a0be9954367a58650ce8027df6eb13991f5dacd70e0a20792eb99",
+          "sha1": "4bc869ebc22e793ca162341091e789e169df660e",
+          "md5": "3911fae345308444bc34d6ca5fe5334b"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "quickjs-kotlin-sources.jar",
+          "url": "quickjs-kt-1.1.4-fork.1-sources.jar",
+          "size": 78676,
+          "sha512": "7ccce8ef7269ee4b7fea41a65af68951f64bc0dee7dc17604745ab2c6ee7d2b0c04b0b390f860796f2b6715f8edc8dd3648816fbe8958d710af512d7a8e8fd72",
+          "sha256": "1c2a173395686d0db190ff5eb14d75caeb1ef51ce8b3f166c71c5a29ac12c238",
+          "sha1": "6c6eea2a4e3b57175ae5a3e99f4a429bb979e240",
+          "md5": "9bc8fe11b7b596f72d22000fae2d9d3e"
+        }
+      ]
+    },
+    {
+      "name": "releaseApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../quickjs-kt-android/1.1.4-fork.1/quickjs-kt-android-1.1.4-fork.1.module",
+        "group": "io.github.dokar3",
+        "module": "quickjs-kt-android",
+        "version": "1.1.4-fork.1"
+      }
+    },
+    {
+      "name": "releaseRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../quickjs-kt-android/1.1.4-fork.1/quickjs-kt-android-1.1.4-fork.1.module",
+        "group": "io.github.dokar3",
+        "module": "quickjs-kt-android",
+        "version": "1.1.4-fork.1"
+      }
+    },
+    {
+      "name": "releaseSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../quickjs-kt-android/1.1.4-fork.1/quickjs-kt-android-1.1.4-fork.1.module",
+        "group": "io.github.dokar3",
+        "module": "quickjs-kt-android",
+        "version": "1.1.4-fork.1"
+      }
+    },
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../quickjs-kt-iosarm64/1.1.4-fork.1/quickjs-kt-iosarm64-1.1.4-fork.1.module",
+        "group": "io.github.dokar3",
+        "module": "quickjs-kt-iosarm64",
+        "version": "1.1.4-fork.1"
+      }
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../quickjs-kt-iosarm64/1.1.4-fork.1/quickjs-kt-iosarm64-1.1.4-fork.1.module",
+        "group": "io.github.dokar3",
+        "module": "quickjs-kt-iosarm64",
+        "version": "1.1.4-fork.1"
+      }
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../quickjs-kt-iosarm64/1.1.4-fork.1/quickjs-kt-iosarm64-1.1.4-fork.1.module",
+        "group": "io.github.dokar3",
+        "module": "quickjs-kt-iosarm64",
+        "version": "1.1.4-fork.1"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../quickjs-kt-iossimulatorarm64/1.1.4-fork.1/quickjs-kt-iossimulatorarm64-1.1.4-fork.1.module",
+        "group": "io.github.dokar3",
+        "module": "quickjs-kt-iossimulatorarm64",
+        "version": "1.1.4-fork.1"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../quickjs-kt-iossimulatorarm64/1.1.4-fork.1/quickjs-kt-iossimulatorarm64-1.1.4-fork.1.module",
+        "group": "io.github.dokar3",
+        "module": "quickjs-kt-iossimulatorarm64",
+        "version": "1.1.4-fork.1"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../quickjs-kt-iossimulatorarm64/1.1.4-fork.1/quickjs-kt-iossimulatorarm64-1.1.4-fork.1.module",
+        "group": "io.github.dokar3",
+        "module": "quickjs-kt-iossimulatorarm64",
+        "version": "1.1.4-fork.1"
+      }
+    },
+    {
+      "name": "iosX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../quickjs-kt-iosx64/1.1.4-fork.1/quickjs-kt-iosx64-1.1.4-fork.1.module",
+        "group": "io.github.dokar3",
+        "module": "quickjs-kt-iosx64",
+        "version": "1.1.4-fork.1"
+      }
+    },
+    {
+      "name": "iosX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../quickjs-kt-iosx64/1.1.4-fork.1/quickjs-kt-iosx64-1.1.4-fork.1.module",
+        "group": "io.github.dokar3",
+        "module": "quickjs-kt-iosx64",
+        "version": "1.1.4-fork.1"
+      }
+    },
+    {
+      "name": "iosX64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../quickjs-kt-iosx64/1.1.4-fork.1/quickjs-kt-iosx64-1.1.4-fork.1.module",
+        "group": "io.github.dokar3",
+        "module": "quickjs-kt-iosx64",
+        "version": "1.1.4-fork.1"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../quickjs-kt-jvm/1.1.4-fork.1/quickjs-kt-jvm-1.1.4-fork.1.module",
+        "group": "io.github.dokar3",
+        "module": "quickjs-kt-jvm",
+        "version": "1.1.4-fork.1"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../quickjs-kt-jvm/1.1.4-fork.1/quickjs-kt-jvm-1.1.4-fork.1.module",
+        "group": "io.github.dokar3",
+        "module": "quickjs-kt-jvm",
+        "version": "1.1.4-fork.1"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../quickjs-kt-jvm/1.1.4-fork.1/quickjs-kt-jvm-1.1.4-fork.1.module",
+        "group": "io.github.dokar3",
+        "module": "quickjs-kt-jvm",
+        "version": "1.1.4-fork.1"
+      }
+    },
+    {
+      "name": "linuxArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "linux_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../quickjs-kt-linuxarm64/1.1.4-fork.1/quickjs-kt-linuxarm64-1.1.4-fork.1.module",
+        "group": "io.github.dokar3",
+        "module": "quickjs-kt-linuxarm64",
+        "version": "1.1.4-fork.1"
+      }
+    },
+    {
+      "name": "linuxArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "linux_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../quickjs-kt-linuxarm64/1.1.4-fork.1/quickjs-kt-linuxarm64-1.1.4-fork.1.module",
+        "group": "io.github.dokar3",
+        "module": "quickjs-kt-linuxarm64",
+        "version": "1.1.4-fork.1"
+      }
+    },
+    {
+      "name": "linuxX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "linux_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../quickjs-kt-linuxx64/1.1.4-fork.1/quickjs-kt-linuxx64-1.1.4-fork.1.module",
+        "group": "io.github.dokar3",
+        "module": "quickjs-kt-linuxx64",
+        "version": "1.1.4-fork.1"
+      }
+    },
+    {
+      "name": "linuxX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "linux_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../quickjs-kt-linuxx64/1.1.4-fork.1/quickjs-kt-linuxx64-1.1.4-fork.1.module",
+        "group": "io.github.dokar3",
+        "module": "quickjs-kt-linuxx64",
+        "version": "1.1.4-fork.1"
+      }
+    },
+    {
+      "name": "macosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../quickjs-kt-macosarm64/1.1.4-fork.1/quickjs-kt-macosarm64-1.1.4-fork.1.module",
+        "group": "io.github.dokar3",
+        "module": "quickjs-kt-macosarm64",
+        "version": "1.1.4-fork.1"
+      }
+    },
+    {
+      "name": "macosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../quickjs-kt-macosarm64/1.1.4-fork.1/quickjs-kt-macosarm64-1.1.4-fork.1.module",
+        "group": "io.github.dokar3",
+        "module": "quickjs-kt-macosarm64",
+        "version": "1.1.4-fork.1"
+      }
+    },
+    {
+      "name": "macosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../quickjs-kt-macosarm64/1.1.4-fork.1/quickjs-kt-macosarm64-1.1.4-fork.1.module",
+        "group": "io.github.dokar3",
+        "module": "quickjs-kt-macosarm64",
+        "version": "1.1.4-fork.1"
+      }
+    },
+    {
+      "name": "macosX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "macos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../quickjs-kt-macosx64/1.1.4-fork.1/quickjs-kt-macosx64-1.1.4-fork.1.module",
+        "group": "io.github.dokar3",
+        "module": "quickjs-kt-macosx64",
+        "version": "1.1.4-fork.1"
+      }
+    },
+    {
+      "name": "macosX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "macos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../quickjs-kt-macosx64/1.1.4-fork.1/quickjs-kt-macosx64-1.1.4-fork.1.module",
+        "group": "io.github.dokar3",
+        "module": "quickjs-kt-macosx64",
+        "version": "1.1.4-fork.1"
+      }
+    },
+    {
+      "name": "macosX64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "macos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../quickjs-kt-macosx64/1.1.4-fork.1/quickjs-kt-macosx64-1.1.4-fork.1.module",
+        "group": "io.github.dokar3",
+        "module": "quickjs-kt-macosx64",
+        "version": "1.1.4-fork.1"
+      }
+    },
+    {
+      "name": "mingwX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "mingw_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../quickjs-kt-mingwx64/1.1.4-fork.1/quickjs-kt-mingwx64-1.1.4-fork.1.module",
+        "group": "io.github.dokar3",
+        "module": "quickjs-kt-mingwx64",
+        "version": "1.1.4-fork.1"
+      }
+    },
+    {
+      "name": "mingwX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "mingw_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../quickjs-kt-mingwx64/1.1.4-fork.1/quickjs-kt-mingwx64-1.1.4-fork.1.module",
+        "group": "io.github.dokar3",
+        "module": "quickjs-kt-mingwx64",
+        "version": "1.1.4-fork.1"
+      }
+    },
+    {
+      "name": "tvosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "tvos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../quickjs-kt-tvosarm64/1.1.4-fork.1/quickjs-kt-tvosarm64-1.1.4-fork.1.module",
+        "group": "io.github.dokar3",
+        "module": "quickjs-kt-tvosarm64",
+        "version": "1.1.4-fork.1"
+      }
+    },
+    {
+      "name": "tvosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "tvos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../quickjs-kt-tvosarm64/1.1.4-fork.1/quickjs-kt-tvosarm64-1.1.4-fork.1.module",
+        "group": "io.github.dokar3",
+        "module": "quickjs-kt-tvosarm64",
+        "version": "1.1.4-fork.1"
+      }
+    },
+    {
+      "name": "tvosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "tvos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../quickjs-kt-tvosarm64/1.1.4-fork.1/quickjs-kt-tvosarm64-1.1.4-fork.1.module",
+        "group": "io.github.dokar3",
+        "module": "quickjs-kt-tvosarm64",
+        "version": "1.1.4-fork.1"
+      }
+    },
+    {
+      "name": "tvosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "tvos_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../quickjs-kt-tvossimulatorarm64/1.1.4-fork.1/quickjs-kt-tvossimulatorarm64-1.1.4-fork.1.module",
+        "group": "io.github.dokar3",
+        "module": "quickjs-kt-tvossimulatorarm64",
+        "version": "1.1.4-fork.1"
+      }
+    },
+    {
+      "name": "tvosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "tvos_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../quickjs-kt-tvossimulatorarm64/1.1.4-fork.1/quickjs-kt-tvossimulatorarm64-1.1.4-fork.1.module",
+        "group": "io.github.dokar3",
+        "module": "quickjs-kt-tvossimulatorarm64",
+        "version": "1.1.4-fork.1"
+      }
+    },
+    {
+      "name": "tvosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "tvos_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../quickjs-kt-tvossimulatorarm64/1.1.4-fork.1/quickjs-kt-tvossimulatorarm64-1.1.4-fork.1.module",
+        "group": "io.github.dokar3",
+        "module": "quickjs-kt-tvossimulatorarm64",
+        "version": "1.1.4-fork.1"
+      }
+    }
+  ]
+}
