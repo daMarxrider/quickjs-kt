@@ -32,6 +32,12 @@ void qjs_set_max_stack_size(JSRuntime *rt, size_t max_stack_size);
 /* JS_UpdateStackTop(), and limit the max stack size to the stack the current thread has left. */
 void qjs_update_stack_top(JSRuntime *rt);
 
+/* Stop the deadline while no JavaScript runs, keeping the time left. */
+void qjs_interrupt_pause_deadline(void *state);
+
+/* Restart a paused deadline with the time that was left. */
+void qjs_interrupt_resume_deadline(void *state);
+
 /* 1 if the handler aborted an evaluation since the last reset. */
 int qjs_interrupt_fired(void *state);
 
