@@ -22,6 +22,8 @@ typedef struct QjsInterruptState {
     int64_t deadline_ms;
     // 0 = no limit
     size_t max_stack_size;
+    // Millis left when the deadline was paused, 0 = not paused
+    int64_t paused_left_ms;
 } QjsInterruptState;
 
 // Stack left below the limit for what QuickJS doesn't check: host functions,
@@ -129,6 +131,7 @@ void qjs_interrupt_reset(void *state, int64_t timeout_ms) {
     if (s != NULL) {
         int64_t deadline = timeout_ms > 0 ? qjs_now_ms() + timeout_ms : 0;
         __atomic_store_n(&s->deadline_ms, deadline, __ATOMIC_RELEASE);
+        s->paused_left_ms = 0;
         __atomic_store_n(&s->requested, 0, __ATOMIC_RELEASE);
         __atomic_store_n(&s->fired, 0, __ATOMIC_RELEASE);
     }
@@ -154,6 +157,28 @@ void qjs_update_stack_top(JSRuntime *rt, void *state) {
     if (state != NULL && !qjs_interrupt_fired(state)) {
         size_t max_stack_size = ((QjsInterruptState *) state)->max_stack_size;
         JS_SetMaxStackSize(rt, qjs_thread_max_stack_size(max_stack_size));
+    }
+}
+
+void qjs_interrupt_pause_deadline(void *state) {
+    QjsInterruptState *s = state;
+    if (s == NULL) {
+        return;
+    }
+    int64_t deadline = __atomic_load_n(&s->deadline_ms, __ATOMIC_ACQUIRE);
+    int64_t left = deadline - qjs_now_ms();
+    // A deadline that has passed stays, so the next check fires
+    if (deadline > 0 && left > 0) {
+        s->paused_left_ms = left;
+        __atomic_store_n(&s->deadline_ms, 0, __ATOMIC_RELEASE);
+    }
+}
+
+void qjs_interrupt_resume_deadline(void *state) {
+    QjsInterruptState *s = state;
+    if (s != NULL && s->paused_left_ms > 0) {
+        __atomic_store_n(&s->deadline_ms, qjs_now_ms() + s->paused_left_ms, __ATOMIC_RELEASE);
+        s->paused_left_ms = 0;
     }
 }
 
