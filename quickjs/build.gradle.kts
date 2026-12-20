@@ -168,3 +168,13 @@ afterEvaluate {
         enabled = false
     }
 }
+
+// Fork only: a file repository that the fork-maven workflow pushes to the 'maven' branch
+publishing {
+    repositories {
+        maven {
+            name = "fork"
+            url = uri(rootProject.layout.buildDirectory.dir("fork-maven"))
+        }
+    }
+}

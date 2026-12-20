@@ -1,0 +1,71 @@
+# Fork only: builds the release like publish.yaml and pushes the Maven repository
+# to the 'maven' branch, readable at
+# https://raw.githubusercontent.com/daMarxrider/quickjs-kt/maven/
+name: Fork Maven
+
+on:
+  push:
+    tags: [ 'v*-fork.*' ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: macos-latest
+
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          submodules: recursive
+
+      - name: Setup JDK
+        uses: actions/setup-java@v6
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+
+      - name: Setup CMake
+        uses: jwlawson/actions-setup-cmake@v2.2
+
+      - name: Setup ninja-build
+        uses: seanmiddleditch/gha-setup-ninja@master
+
+      - name: Setup Zig
+        uses: goto-bus-stop/setup-zig@v2
+        with:
+          version: 0.12.0
+
+      - name: Set Bun.js
+        uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: latest
+
+      - name: Install multiplatform JDKs
+        run: bun scripts/setupMultiplatformJdks.ts
+
+      - uses: gradle/actions/setup-gradle@v6
+
+      - name: Grant execute permission for scripts
+        run: |
+          chmod +x gradlew
+          chmod +x quickjs/native/cmake/zig-ar.sh
+          chmod +x quickjs/native/cmake/zig-ranlib.sh
+
+      - name: Publish to the fork repository
+        run: ./gradlew :quickjs:publishAllPublicationsToForkRepository --no-configuration-cache
+        env:
+          ORG_GRADLE_PROJECT_RELEASE_SIGNING_ENABLED: false
+
+      - name: Push to the maven branch
+        run: |
+          git clone --depth 1 --branch maven \
+            "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" maven-branch
+          cp -R build/fork-maven/. maven-branch/
+          cd maven-branch
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Publish ${{ github.ref_name }}"
+          git push origin maven
