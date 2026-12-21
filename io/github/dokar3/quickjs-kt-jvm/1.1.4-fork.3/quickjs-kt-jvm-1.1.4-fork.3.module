@@ -1,0 +1,109 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../quickjs-kt/1.1.4-fork.3/quickjs-kt-1.1.4-fork.3.module",
+    "group": "io.github.dokar3",
+    "module": "quickjs-kt",
+    "version": "1.1.4-fork.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "quickjs-jvm.jar",
+          "url": "quickjs-kt-jvm-1.1.4-fork.3.jar",
+          "size": 2418757,
+          "sha512": "cda0c7acd5b150d0180d5ab28ecf26bff48c446932b42d9c2b42c086fdf015439800c561f53873dc78a6d3ce545ab71ead919962058e506f631a974668210ce5",
+          "sha256": "35379e07da27534879967b3dea8958ad94758f6722bbb4837b0b644fc94d27b0",
+          "sha1": "62128e4b542a546b1a0f2669484feb81c15845db",
+          "md5": "a816230ebd59ae909a567dfad7675351"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "quickjs-jvm.jar",
+          "url": "quickjs-kt-jvm-1.1.4-fork.3.jar",
+          "size": 2418757,
+          "sha512": "cda0c7acd5b150d0180d5ab28ecf26bff48c446932b42d9c2b42c086fdf015439800c561f53873dc78a6d3ce545ab71ead919962058e506f631a974668210ce5",
+          "sha256": "35379e07da27534879967b3dea8958ad94758f6722bbb4837b0b644fc94d27b0",
+          "sha1": "62128e4b542a546b1a0f2669484feb81c15845db",
+          "md5": "a816230ebd59ae909a567dfad7675351"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "quickjs-jvm-sources.jar",
+          "url": "quickjs-kt-jvm-1.1.4-fork.3-sources.jar",
+          "size": 45148,
+          "sha512": "2a0dc82fd99386ead3c2426b5d13177bcdfd73c1d4cba23c9da23afe60d7bc8c2b086790b88cb276a8734d2cc71ae16186fbbe122cab40ae2142cf26602aedd9",
+          "sha256": "458429c11d233fcc9d1d25454762b39e4c2a2c72683d86d91212a4ce3307440a",
+          "sha1": "e6d1121d4d65c24d1617dc11dafd511727ff4e16",
+          "md5": "aee7ede4d2962f61a08b3e7a537b03a5"
+        }
+      ]
+    }
+  ]
+}

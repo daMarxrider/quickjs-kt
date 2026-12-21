@@ -1,0 +1,125 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../quickjs-kt/1.1.4-fork.3/quickjs-kt-1.1.4-fork.3.module",
+    "group": "io.github.dokar3",
+    "module": "quickjs-kt",
+    "version": "1.1.4-fork.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "quickjs-iosSimulatorArm64Main.klib",
+          "url": "quickjs-kt-iossimulatorarm64-1.1.4-fork.3.klib",
+          "size": 281273,
+          "sha512": "b9a7b5697ac8e82c91b19a08113ecb7d245f44a0b4e895d37c5b2472922e51fd032d6edcb6f7559c6e3af377580b8142337a7c1d0dc61db06f8d23a1ff2fbbd0",
+          "sha256": "14b9818558e4b1f183f3c4b50ec4285f63d64d86d2fed22f3f9a73246be3fa60",
+          "sha1": "7d906b947c179ff3430d8583b6a033e3b8dc2b15",
+          "md5": "48a15c01aac41ec057061dfb96c5aead"
+        },
+        {
+          "name": "quickjs-iosSimulatorArm64Cinterop-quickjsMain.klib",
+          "url": "quickjs-kt-iossimulatorarm64-1.1.4-fork.3-cinterop-quickjs.klib",
+          "size": 464257,
+          "sha512": "7b4d283ac6bd6916558a4d214b19fb29bd74f92a5edda6d0ea99f8cf3944062531a502c2cdadf23596247d898196e8fab461e25e66534da401fd5c9172bef322",
+          "sha256": "9308fed61aa924a1ab63f8cbf6c857c60b0d5d24a7bbcb29dcd617d6c9a6b7ea",
+          "sha1": "5faffd324c1de6686deb0f0342dc19679d3bd4b0",
+          "md5": "269c25e71a0ffd0a8943108e393c655c"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "quickjs-iossimulatorarm64-sources.jar",
+          "url": "quickjs-kt-iossimulatorarm64-1.1.4-fork.3-sources.jar",
+          "size": 63053,
+          "sha512": "03434f47d1d9fb2769e585987ad79b2e32fa024fbde00d1685525ea6972270deb19160632a795435d376fbbf0dc7819b807c690be7ea4646d0586cc2dc15fe54",
+          "sha256": "489f282b13c015e80bca1b3a2cdc71b5d1899499512d1266ad94265313ffbd4f",
+          "sha1": "deadf6acf0e979aae0f432dc20186b71c96a57b7",
+          "md5": "9ab1791eddb4cf337245f40e4dcad402"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "quickjs-iossimulatorarm64-metadata.jar",
+          "url": "quickjs-kt-iossimulatorarm64-1.1.4-fork.3-metadata.jar",
+          "size": 94028,
+          "sha512": "0653464db229d8c44689636e99166265d2a64f18a430cb478e4e46a8fecd50c66e873a170b121dcb4056901919f71072f72d1a558243342f8082473aeb18057e",
+          "sha256": "3c53edb897a5de202aec092c50a2529cd31bd8b6970332afeb73bd880304c9bb",
+          "sha1": "6fb86de83c97e2efb047cbb825dcd53df590fed6",
+          "md5": "5341044ac87c1c9c3460c83b17d26639"
+        }
+      ]
+    }
+  ]
+}

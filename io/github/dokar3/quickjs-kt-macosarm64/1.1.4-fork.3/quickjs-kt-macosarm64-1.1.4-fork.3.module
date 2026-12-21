@@ -1,0 +1,125 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../quickjs-kt/1.1.4-fork.3/quickjs-kt-1.1.4-fork.3.module",
+    "group": "io.github.dokar3",
+    "module": "quickjs-kt",
+    "version": "1.1.4-fork.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "macosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "quickjs-macosArm64Main.klib",
+          "url": "quickjs-kt-macosarm64-1.1.4-fork.3.klib",
+          "size": 281221,
+          "sha512": "ead24fe83042a3815ec1cf7227fead5edeeae404e49ed5a1e145ed457ffd4cfb4a83bd71d629b58a005fb72c4f38717ed8404a5a1bee36aae0e78aa9be823155",
+          "sha256": "2782c6d1812fe387f9d7eff5dc95481bc4b61bedc24e2489b473b66488be0195",
+          "sha1": "6a2d8d46ca24d3380b11263fff772e73e37c0e52",
+          "md5": "370872b802c9fdbece8f03f83570dc14"
+        },
+        {
+          "name": "quickjs-macosArm64Cinterop-quickjsMain.klib",
+          "url": "quickjs-kt-macosarm64-1.1.4-fork.3-cinterop-quickjs.klib",
+          "size": 481565,
+          "sha512": "281ffc8336f4efd0a5a705a4da9eedcc4aafabded1558b5433c17c76a2544ead386d20ff48bd79995913e07d30c7a914e1c3e0d280c66349768747c99f4888a2",
+          "sha256": "69ffcbfedc469ca9c66a138d4554bc31e0f6194c0a189f74ed5277e211511d3e",
+          "sha1": "80ddc5751fd8a0bba468b5f4f206f8876e857ae6",
+          "md5": "b16e9d55c3b21e200e75b683c9768168"
+        }
+      ]
+    },
+    {
+      "name": "macosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "quickjs-macosarm64-sources.jar",
+          "url": "quickjs-kt-macosarm64-1.1.4-fork.3-sources.jar",
+          "size": 63053,
+          "sha512": "03434f47d1d9fb2769e585987ad79b2e32fa024fbde00d1685525ea6972270deb19160632a795435d376fbbf0dc7819b807c690be7ea4646d0586cc2dc15fe54",
+          "sha256": "489f282b13c015e80bca1b3a2cdc71b5d1899499512d1266ad94265313ffbd4f",
+          "sha1": "deadf6acf0e979aae0f432dc20186b71c96a57b7",
+          "md5": "9ab1791eddb4cf337245f40e4dcad402"
+        }
+      ]
+    },
+    {
+      "name": "macosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "quickjs-macosarm64-metadata.jar",
+          "url": "quickjs-kt-macosarm64-1.1.4-fork.3-metadata.jar",
+          "size": 94028,
+          "sha512": "0653464db229d8c44689636e99166265d2a64f18a430cb478e4e46a8fecd50c66e873a170b121dcb4056901919f71072f72d1a558243342f8082473aeb18057e",
+          "sha256": "3c53edb897a5de202aec092c50a2529cd31bd8b6970332afeb73bd880304c9bb",
+          "sha1": "6fb86de83c97e2efb047cbb825dcd53df590fed6",
+          "md5": "5341044ac87c1c9c3460c83b17d26639"
+        }
+      ]
+    }
+  ]
+}

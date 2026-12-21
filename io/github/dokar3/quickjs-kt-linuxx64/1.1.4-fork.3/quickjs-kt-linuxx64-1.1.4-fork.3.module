@@ -1,0 +1,88 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../quickjs-kt/1.1.4-fork.3/quickjs-kt-1.1.4-fork.3.module",
+    "group": "io.github.dokar3",
+    "module": "quickjs-kt",
+    "version": "1.1.4-fork.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "linuxX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "linux_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "quickjs-linuxX64Main.klib",
+          "url": "quickjs-kt-linuxx64-1.1.4-fork.3.klib",
+          "size": 281209,
+          "sha512": "f89e94a516ee93edb7f7cd35ffd9644fb3cf6b201ae557f3e7b515cb9165cb0ce8c054601d31f673a7cea05a7765383b559ef2a84ce5a2a2a21bf3f18665f32c",
+          "sha256": "c07e56ee183a4c36f4f351bdcff21d14c477495c1ac1b5e444bffabf4e269f74",
+          "sha1": "5166c937a968339a483b94c577543fca29c27ced",
+          "md5": "5f9b7b646b2e25df9d849a97fa04f9e2"
+        },
+        {
+          "name": "quickjs-linuxX64Cinterop-quickjsMain.klib",
+          "url": "quickjs-kt-linuxx64-1.1.4-fork.3-cinterop-quickjs.klib",
+          "size": 494637,
+          "sha512": "90b950d61a10841708991e323463421a6396b437b3a5287784403de6dc2c36f84029358fd5c12019b43b6ef87e29f5996070ee1ced5d416baa349a82c99b2aa5",
+          "sha256": "9ce9b8233cec2d9fb2e09f5ecefe759469dd4997fbcd500d37a77e53503d5b20",
+          "sha1": "0be0ec4be8ffb22bef4fe401210c3559c449c938",
+          "md5": "d37b5237e57ebfb0571dbfdd2542ee27"
+        }
+      ]
+    },
+    {
+      "name": "linuxX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "linux_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "quickjs-linuxx64-sources.jar",
+          "url": "quickjs-kt-linuxx64-1.1.4-fork.3-sources.jar",
+          "size": 63053,
+          "sha512": "03434f47d1d9fb2769e585987ad79b2e32fa024fbde00d1685525ea6972270deb19160632a795435d376fbbf0dc7819b807c690be7ea4646d0586cc2dc15fe54",
+          "sha256": "489f282b13c015e80bca1b3a2cdc71b5d1899499512d1266ad94265313ffbd4f",
+          "sha1": "deadf6acf0e979aae0f432dc20186b71c96a57b7",
+          "md5": "9ab1791eddb4cf337245f40e4dcad402"
+        }
+      ]
+    }
+  ]
+}

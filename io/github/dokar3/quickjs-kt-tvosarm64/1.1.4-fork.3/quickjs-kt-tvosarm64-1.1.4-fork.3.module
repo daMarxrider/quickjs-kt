@@ -1,0 +1,125 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../quickjs-kt/1.1.4-fork.3/quickjs-kt-1.1.4-fork.3.module",
+    "group": "io.github.dokar3",
+    "module": "quickjs-kt",
+    "version": "1.1.4-fork.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "tvosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "tvos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "quickjs-tvosArm64Main.klib",
+          "url": "quickjs-kt-tvosarm64-1.1.4-fork.3.klib",
+          "size": 281215,
+          "sha512": "2e8e2883179e8792515772e969638511b17821d6ddd0f0a6f1ef225effc7703658ea0feff5cb00a029164a3d253a06623e2fad7b26f47476463b75b2a43bbad2",
+          "sha256": "a20a3da588e3a8ed48e8ce1e92d5c45231a424efddf9744476ff19b978adf09b",
+          "sha1": "a37b5f2805c9730c9ac71996fe59787c9c36bf6a",
+          "md5": "82ae446b7ef17ac1e1b13600186899ac"
+        },
+        {
+          "name": "quickjs-tvosArm64Cinterop-quickjsMain.klib",
+          "url": "quickjs-kt-tvosarm64-1.1.4-fork.3-cinterop-quickjs.klib",
+          "size": 463492,
+          "sha512": "ab3f3f55d55643c97d01d1a4cc3a4542b4923794c6a757c5409b068d662db6fc4915fbcea4cbd3ffb26cba7ad50afa33f19c58dc88fc8e845a5d1d422d4aa8c6",
+          "sha256": "0715624897b71d55cb7734d12235c77b69559f4cc027de1c7bd8fafda3cd3839",
+          "sha1": "bb5584864843a27a1b75ef209cc61b2876ffad9a",
+          "md5": "78cdd8966d65eb04d8c98f741059f0b9"
+        }
+      ]
+    },
+    {
+      "name": "tvosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "tvos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "quickjs-tvosarm64-sources.jar",
+          "url": "quickjs-kt-tvosarm64-1.1.4-fork.3-sources.jar",
+          "size": 63053,
+          "sha512": "03434f47d1d9fb2769e585987ad79b2e32fa024fbde00d1685525ea6972270deb19160632a795435d376fbbf0dc7819b807c690be7ea4646d0586cc2dc15fe54",
+          "sha256": "489f282b13c015e80bca1b3a2cdc71b5d1899499512d1266ad94265313ffbd4f",
+          "sha1": "deadf6acf0e979aae0f432dc20186b71c96a57b7",
+          "md5": "9ab1791eddb4cf337245f40e4dcad402"
+        }
+      ]
+    },
+    {
+      "name": "tvosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "tvos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "quickjs-tvosarm64-metadata.jar",
+          "url": "quickjs-kt-tvosarm64-1.1.4-fork.3-metadata.jar",
+          "size": 94028,
+          "sha512": "0653464db229d8c44689636e99166265d2a64f18a430cb478e4e46a8fecd50c66e873a170b121dcb4056901919f71072f72d1a558243342f8082473aeb18057e",
+          "sha256": "3c53edb897a5de202aec092c50a2529cd31bd8b6970332afeb73bd880304c9bb",
+          "sha1": "6fb86de83c97e2efb047cbb825dcd53df590fed6",
+          "md5": "5341044ac87c1c9c3460c83b17d26639"
+        }
+      ]
+    }
+  ]
+}
